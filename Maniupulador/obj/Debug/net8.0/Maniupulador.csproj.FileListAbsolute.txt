@@ -1,0 +1,14 @@
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/bin/Debug/net8.0/Maniupulador
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/bin/Debug/net8.0/Maniupulador.deps.json
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/bin/Debug/net8.0/Maniupulador.runtimeconfig.json
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/bin/Debug/net8.0/Maniupulador.dll
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/bin/Debug/net8.0/Maniupulador.pdb
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/Maniupulador.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/Maniupulador.AssemblyInfoInputs.cache
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/Maniupulador.AssemblyInfo.cs
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/Maniupulador.csproj.CoreCompileInputs.cache
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/Maniupulador.dll
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/refint/Maniupulador.dll
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/Maniupulador.pdb
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/Maniupulador.genruntimeconfig.cache
+/Users/jostinmartinez/RiderProjects/Maniupulador/Maniupulador/obj/Debug/net8.0/ref/Maniupulador.dll
